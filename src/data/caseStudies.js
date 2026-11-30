@@ -561,18 +561,14 @@ export const caseStudies = [
       "**I designed the full brand identity,** extended across food photography, smoothie cups, salad bowls, napkins and delivery packaging.",
     role: ["Brand Identity", "Packaging Design", "Food Photography Direction", "Creative Direction"],
     heroImage: "/juslaitues-new/01.jpg",
+    heroAspect: "aspect-[1600/918]", // ratio réel : photo du haut entière
     sections: [
       {
         tag: "The identity",
         headline: "Fresh, stylized, organic.",
         body: "Stylized vegetable forms and an organic graphic language **built a visual shorthand for freshness**, carrying the whole brand with no storefront to lean on.",
-        images: ["/juslaitues-new/02.jpg", "/juslaitues-new/03.jpg", "/juslaitues-new/04.jpg", "/juslaitues-new/05.jpg"],
-      },
-      {
-        tag: "The packaging",
-        headline: "From screen to doorstep.",
-        body: "Cups, bowls, napkins and packaging, built as one seamless experience, **proof a virtual restaurant can feel fully real.**",
-        images: ["/juslaitues-new/06.jpg", "/juslaitues-new/07.jpg", "/juslaitues-new/08.jpg", "/juslaitues-new/09.jpg", "/juslaitues-new/10.jpg"],
+        stagger: "large", // quinconce en grand, peu d'espace : images entières, rien n'est coupé
+        images: ["/juslaitues-new/10.jpg", "/juslaitues-new/02.jpg", "/juslaitues-new/03.jpg", "/juslaitues-new/04.jpg", "/juslaitues-new/05.jpg", "/juslaitues-new/06.jpg", "/juslaitues-new/07.jpg", "/juslaitues-new/08.jpg", "/juslaitues-new/09.jpg"], // packaging à la suite, sans texte
       },
     ],
     results: null,

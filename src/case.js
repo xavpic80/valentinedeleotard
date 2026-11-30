@@ -65,7 +65,7 @@ function sectionMedia(s) {
   }
   if (s.images && s.stagger) {
     // Disposition en quinconce (comme la grille du premier rendu de la home) : grande, petite décalée, petite, grande décalée
-    html += `<div class="cs-stagger">${s.images
+    html += `<div class="cs-stagger${s.stagger === "large" ? " cs-stagger--large" : ""}">${s.images
       .map((item, n) => {
         // Une image peut être un objet { src, columns } pour changer sa place/taille dans la grille de 12 colonnes
         const src = typeof item === "string" ? item : item.src;

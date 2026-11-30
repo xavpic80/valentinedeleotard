@@ -368,3 +368,10 @@
 [data-count] { font-variant-numeric: tabular-nums; }
 /* Chiffres de la bande des highlights : blanc, gras, 2x plus gros que le texte */
 .cs-results__list [data-count] { color: #fff; font-weight: 600; font-size: 2em; line-height: 1.1; }
+
+/* Quinconce en grand (stagger: "large") : une image par rangée, presque toute la largeur (11/12), alternée gauche/droite, peu d'espace */
+.cs-stagger--large { row-gap: 1.5vh; }
+.cs-stagger--large .cs-stagger__item { margin-top: 0; }
+.cs-stagger--large .cs-stagger__item:nth-child(odd) { grid-column: 1 / span 11; }
+.cs-stagger--large .cs-stagger__item:nth-child(even) { grid-column: 2 / span 11; }
+@media (max-width: 768px) { .cs-stagger--large { gap: 3vh; } }
