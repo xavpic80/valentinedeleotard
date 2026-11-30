@@ -510,6 +510,7 @@ export const caseStudies = [
   },
   {
     slug: "jonny-italian-eatery",
+    draft: true, // fusionné dans la page Brand Identity (jus-laitues) : plus de carte sur la home
     brand: "Jonny's Italian Eatery",
     title: "A delivery-only Italian sandwich shop",
     category: "Identity",
@@ -547,28 +548,34 @@ export const caseStudies = [
   },
   {
     slug: "jus-laitues",
-    brand: "Jus & Laitues",
-    title: "Making a virtual restaurant feel real",
-    category: "Identity",
+    // Page Brand Identity : Jus & Laitues, puis Jonny's Italian Eatery en dessous
+    brand: "Brand Identity",
+    title: "Making virtual restaurants feel real",
+    category: "Jus & Laitues · Jonny's Italian Eatery",
     year: "2021",
     tileColor: "#0F3D2E",
     tileTextColor: "#B7F5EC",
     tileImage: "/juslaitues-new/01.jpg",
     brief:
-      "Jus & Laitue is a delivery-only restaurant concept under the Goodfood brand, bringing fresh salads and smoothies to our members, with no physical storefront.",
-    idea: "**A visual identity built around fresh greens, stylized vegetable forms and an organic graphic language**, giving a dark kitchen a tangible presence.",
-    whatIDid:
-      "**I designed the full brand identity,** extended across food photography, smoothie cups, salad bowls, napkins and delivery packaging.",
-    role: ["Brand Identity", "Packaging Design", "Food Photography Direction", "Creative Direction"],
+      "During Goodfood's On Demand chapter, we launched a series of delivery-only, dark-kitchen restaurants with no physical storefront. **Two of them were my playground, built from scratch.**",
+    role: ["Brand Identity", "Packaging Design", "Photo Art Direction", "Creative Direction"],
     heroImage: "/juslaitues-new/01.jpg",
     heroAspect: "aspect-[1600/918]", // ratio réel : photo du haut entière
     sections: [
       {
-        tag: "The identity",
+        tag: "Jus & Laitues",
         headline: "Fresh, stylized, organic.",
-        body: "Stylized vegetable forms and an organic graphic language **built a visual shorthand for freshness**, carrying the whole brand with no storefront to lean on.",
+        body: "Fresh salads and smoothies for our members. **A visual identity built around fresh greens, stylized vegetable forms and an organic graphic language**, extended across food photography, cups, bowls, napkins and delivery packaging.",
         stagger: "large", // quinconce en grand, peu d'espace : images entières, rien n'est coupé
-        images: ["/juslaitues-new/10.jpg", "/juslaitues-new/02.jpg", "/juslaitues-new/03.jpg", "/juslaitues-new/04.jpg", "/juslaitues-new/05.jpg", "/juslaitues-new/06.jpg", "/juslaitues-new/07.jpg", "/juslaitues-new/08.jpg", "/juslaitues-new/09.jpg"], // packaging à la suite, sans texte
+        images: ["/juslaitues-new/10.jpg", "/juslaitues-new/02.jpg", "/juslaitues-new/03.jpg", "/juslaitues-new/04.jpg", "/juslaitues-new/05.jpg", "/juslaitues-new/06.jpg", "/juslaitues-new/07.jpg"], // packaging à la suite, sans texte
+      },
+      {
+        // Jonny's Italian Eatery, sous Jus & Laitues (reprend la mise en page de son ancienne page)
+        tag: "Jonny's Italian Eatery",
+        headline: "Authenticity, fast.",
+        body: "A handcrafted, made-to-order Italian sandwich delivered in 20 minutes. **I created the brand identity, designed the packaging system and led the photo art direction**, so delivery actually feels like the better option.",
+        stagger: "large", // même disposition que Jus & Laitues : grand quinconce, peu d'espace
+        images: ["/kaleido2/09.jpg", "/jonny-new/02-bag.jpg", "/jonny-new/03-cards.jpg", "/jonny-new/05-cup.jpg", "/jonny-new/04-jonny.gif", "/jonny-new/07-wraps.jpg", "/jonny-new/06-sandwich.jpg"],
       },
     ],
     results: null,
