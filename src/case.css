@@ -375,3 +375,13 @@
 .cs-stagger--large .cs-stagger__item:nth-child(odd) { grid-column: 1 / span 11; }
 .cs-stagger--large .cs-stagger__item:nth-child(even) { grid-column: 2 / span 11; }
 @media (max-width: 768px) { .cs-stagger--large { gap: 3vh; } }
+
+/* Section sans texte : collée à la précédente */
+.cs-section.cs-section--notext { padding-top: 2vh; }
+
+/* Rangée d'images entières, même hauteur, sans rognage (imageRow) */
+.cs-row { display: flex; gap: 1.5rem; align-items: flex-start; }
+.cs-section > .media + .cs-row { margin-top: 1.5rem; }
+.cs-row__item { min-width: 0; }
+.cs-row__item .media img { width: 100%; height: auto; display: block; }
+@media (max-width: 768px) { .cs-row { gap: 0.75rem; } }

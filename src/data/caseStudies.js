@@ -335,24 +335,26 @@ export const caseStudies = [
         tag: "The campaign",
         headline: "From the homepage to the store shelf.",
         body: "**The Come Together campaign had to read as one brand everywhere it showed up**: website, inbox, in-store window, down to how it was actually merchandised on the shelf.",
+        image: "/davidstea-new/in-situ-website.jpg", // la homepage en entier, pleine largeur
+        // Les 3 autres en dessous, entières et à la même hauteur (ratio = largeur / hauteur)
+        imageRow: true,
         images: [
-          "/davidstea-new/in-situ-website.jpg",
-          "/davidstea-new/in-situ-mobile.jpg",
-          "/davidstea-new/in-situ-storefront.jpg",
-          "/davidstea-new/in-situ-store-display.jpg",
+          { src: "/davidstea-new/in-situ-mobile.jpg", ratio: 1195 / 1600 },
+          { src: "/davidstea-new/in-situ-storefront.jpg", ratio: 1335 / 1600 },
+          { src: "/davidstea-new/in-situ-store-display.jpg", ratio: 863 / 1600 },
         ],
-        imageGrid: true,
       },
       {
         bgColor: "#B7F5EC",
         images: [
-          ...Array.from({ length: 25 }, (_, i) => `/davidstea-new/collection-story/slide-${String(i + 1).padStart(2, "0")}.jpg`),
+          // Texte d'intro du carrousel : en premier, avant les 25 visuels
           {
             bg: "#000000",
             color: "#FFF8EC",
             heading: "From a simple tea to a full world.",
             body: "Every collection started with the tea, then came the real job: **building the full storytelling around it.** Trend research, colour palette and illustration style, then packaging, gift sets, storefront windows, down to **how the story lived on the shelf.**",
           },
+          ...Array.from({ length: 25 }, (_, i) => `/davidstea-new/collection-story/slide-${String(i + 1).padStart(2, "0")}.jpg`),
         ],
         imageCarousel: true,
       },

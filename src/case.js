@@ -106,6 +106,11 @@ function sectionMedia(s) {
         .map((m) => mediaItem(m, "cs-strip__item"))
         .join("")}</div></div>
         <p class="cs-strip__hint">Drag or scroll sideways →</p>`;
+    } else if (s.imageRow) {
+      // Une rangée d'images entières à la même hauteur : chaque image prend une largeur proportionnelle à son format
+      html += `<div class="cs-row">${s.images
+        .map((m) => `<div class="cs-row__item" style="flex:${m.ratio}">${mediaItem(m.src)}</div>`)
+        .join("")}</div>`;
     } else if (s.images.length === 1) {
       html += mediaItem(s.images[0], "media--full");
     } else {
@@ -143,7 +148,9 @@ function renderSection(s, i) {
   if (s.box) return renderBox(s);
   const text = s.galleryText ? "" : sectionText(s); // galleryText : le texte est dans la bande
   const media = sectionMedia(s);
-  return `<section class="cs-section${s.gallery ? " cs-section--gallery" : ""}" data-index="${i}">
+  // Section sans texte : elle prolonge la précédente, moins d'espace au-dessus
+  const notext = !text && !s.galleryText ? " cs-section--notext" : "";
+  return `<section class="cs-section${s.gallery ? " cs-section--gallery" : ""}${notext}" data-index="${i}">
     ${s.textBelow ? media + text : text + media}
   </section>`;
 }
