@@ -161,22 +161,6 @@ function scrollAnimations() {
     });
   });
 
-  // Marquee infini, accéléré par la vitesse de scroll
-  const row = document.querySelector(".marquee__row");
-  row.appendChild(row.querySelector(".marquee__inner").cloneNode(true));
-  const loop = gsap.to(row, { xPercent: -50, duration: 26, ease: "none", repeat: -1 });
-  ScrollTrigger.create({
-    trigger: ".marquee",
-    start: "top bottom",
-    end: "bottom top",
-    onUpdate: (self) => {
-      const dir = self.direction;
-      const boost = gsap.utils.clamp(1, 6, Math.abs(self.getVelocity()) / 200);
-      gsap.to(loop, { timeScale: boost * dir, duration: 0.2, overwrite: true });
-      gsap.to(loop, { timeScale: dir, duration: 1.2, delay: 0.2, ease: "power2.out" });
-    },
-  });
-
   gsap.utils.toArray(".services__list li").forEach((li) => {
     gsap.from(li.children, {
       y: 40, opacity: 0, duration: 1, stagger: 0.08, ease: EASE_OUT,
